@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nomba Clone</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#"><img src="images/67211a34-83e2-4b4a-a69c-5252f214a7ff.png" alt=""></a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-4">
+          <li class="nav-item"><a class="nav-link" href="#">Personal</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Business</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Developers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Affiliates</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-3">
+          <a href="#" class="text-decoration-none text-dark"><img src="images/nig logo.png" alt=""> Nigeria·EN</a>
+          <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal">
+        <img src="images/dropdown.png" alt="">
+</button>
+          <a href="#" class="text-decoration-none text-dark">Sign In</a>
+          <a href="#" class="btn btn-warning px-4">Get Started</a>
+        </div>
+      </div>
+    </div>
+    
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-6">
+          <h1 class="hero-title">Bank Locally.<br /><span class="hero-highlight">Operate Globally.</span></h1>
+          <p class="hero-subtext">Banking built for ambitious individuals and businesses.</p>
+
+          <div class="d-flex gap-3 app-buttons mt-4">
+            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="" />
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="" />
+          </div>
+        </div>
+
+        <div class="col-lg-6 text-center mt-4 mt-lg-0">
+          <img src="images/screen.png" class="hero-img" alt="Nomba Mockup" />
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Modal -->
+  <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel"><b>Region & Language</b> <br>
+        Customize your experience</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <b>Choose your country</b> <br>
+        <select name="" id="">
+          <option value="">Nigeria</option>
+          <option value="">Belgium</option>
+          <option value="">DRC</option>
+          <option value="">France</option>
+          <option value="">United kingdom</option>
+        </select> <br>
+        <b>Choose your Language </b> <br>
+        <select name="" id="">
+          <option value="">English</option>
+        </select> <br> <br>
+        <button>Apply Changes</button>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
